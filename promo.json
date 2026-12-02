@@ -8,11 +8,11 @@
       "rewardedVideoURL": "https://files.catbox.moe/9p26dl.mp4"
     },
     {
-      "name": "Midnight Car Racing",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+      "name": "Slayer Game Argon",
+      "packageName": "com.school.item.vehicle.factory.argon",
+      "targetAsin": "B0GMXW4Q97",
+      "storeUrl": "https://www.amazon.com/Builder-Stunt-Racing-School-Kids/dp/B0GMXW4Q97",
+      "rewardedVideoURL": "https://files.catbox.moe/9p26dl.mp4"
     },
     {
       "name": "Pizza Delivery Sim OL",
@@ -21,13 +21,6 @@
       "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
       "rewardedVideoURL": "https://files.catbox.moe/x6mgat.mp4"
     },
-     {
-      "name": "Pizza Delivery Sim OL",
-      "packageName": "com.delivery.pidzaa.rydx",
-      "targetAsin": "B0GJ3BDYQ5",
-      "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
-      "rewardedVideoURL": "https://files.catbox.moe/0ybmu4.mp4"
-    },
     {
       "name": "Street Gangster OL",
       "packageName": "com.gangster.crime.game.rog",
@@ -35,6 +28,14 @@
       "storeUrl": "https://www.amazon.com/Real-Crime-Theft-Shooting-Action/dp/B0FY8FFCZR",
       "rewardedVideoURL": "https://files.catbox.moe/lajkl3.mp4"
     },
+     {
+      "name": "Midnight Car Racing",
+      "packageName": "com.car.racing.midnight.dts",
+      "targetAsin": "B0GX34M692",
+      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
+      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+    },
+    
     {
       "name": "Bike Wheelie",
       "packageName": "com.bike.wheeling.racing.master.dts",
