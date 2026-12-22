@@ -5,7 +5,7 @@
       "packageName": "com.school.item.vehicle.factory.argon",
       "targetAsin": "B0GMXW4Q97",
       "storeUrl": "https://www.amazon.com/Builder-Stunt-Racing-School-Kids/dp/B0GMXW4Q97",
-      "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1795523688/Shadow_Slayer_V3.mp4"
+      "rewardedVideoURL": "https://files.catbox.moe/1mcdcw.mp4"
     },
     {
       "name": "Street Gangster OL",
@@ -28,6 +28,13 @@
       "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
       "rewardedVideoURL": "https://files.catbox.moe/8odv11.mp4"
     },
+    {
+      "name": "AirPlane Simulator",
+      "packageName": "com.ikk.flight.pilot.airplane.games",
+      "targetAsin": "B0BFQPLZS1",
+      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
+      "rewardedVideoURL": "https://files.catbox.moe/8odv11.mp4"
+    }
     {
       "name": "Dino Hunting",
       "packageName": "com.dino.family.simulator.hunt",
@@ -55,13 +62,6 @@
       "targetAsin": "B0GMJNQHKY",
       "storeUrl": "https://www.amazon.com/Bike-Wheelie-Stunt-Rider-Extreme/dp/B0GMJNQHKY",
       "rewardedVideoURL": "https://files.catbox.moe/k2a5hw.mp4"
-    },
-    {
-      "name": "AirPlane Simulator",
-      "packageName": "com.ikk.flight.pilot.airplane.games",
-      "targetAsin": "B0BFQPLZS1",
-      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
-      "rewardedVideoURL": "https://files.catbox.moe/8odv11.mp4"
     }
   ]
 }
